@@ -221,4 +221,9 @@ Potential improvements include:
 
 This project was developed for academic learning and demonstration purposes. It illustrates basic concepts of electronic voting, GUI development, database management, hashing and data integrity.
 
-It is not intended for deployment in official elections or any environment requiring certified election security, verified voter identity or legally binding voting results.
+It is not intended for deployment in official elections or any environment requiring certified election security, verified voter identity
+or legally binding voting results.
+
+## Application Screenshots
+
+![EVM Application Overview](screenshots/output.png)
